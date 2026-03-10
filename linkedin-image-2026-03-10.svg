@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0b0e11"/>
+      <stop offset="100%" style="stop-color:#1a2332"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00b8d4"/>
+      <stop offset="100%" style="stop-color:#00e5ff"/>
+    </linearGradient>
+    <linearGradient id="barRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff4444"/>
+      <stop offset="100%" style="stop-color:#ff6b6b"/>
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00b8d4"/>
+      <stop offset="100%" style="stop-color:#00e5ff"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="627" fill="url(#bg)"/>
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.03">
+    <line x1="0" y1="0" x2="1200" y2="627" stroke="white" stroke-width="1"/>
+    <line x1="400" y1="0" x2="1200" y2="400" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="200" x2="1000" y2="627" stroke="white" stroke-width="1"/>
+  </g>
+  
+  <!-- Top accent line -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#teal)"/>
+  
+  <!-- Mutor icon -->
+  <rect x="64" y="64" width="72" height="72" rx="14" fill="#22c55e"/>
+  <g transform="translate(76, 76) scale(2)" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 6V2H8"/>
+    <path d="M15 11v2"/>
+    <path d="M2 12h2"/>
+    <path d="M20 12h2"/>
+    <path d="M20 16a2 2 0 0 1-2 2H8.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 4 20.286V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/>
+    <path d="M9 11v2"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="80" y="195" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="36" fill="white">¿Pedir info o agendar reunión?</text>
+  <text x="80" y="240" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#8899aa">La diferencia en conversión es brutal.</text>
+  
+  <!-- Bar chart area -->
+  <!-- Bar 1: Piden info -->
+  <text x="80" y="310" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#8899aa">Leads que solo piden info</text>
+  <rect x="80" y="320" width="190" height="50" rx="6" fill="url(#barRed)" opacity="0.9"/>
+  <text x="290" y="352" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="42" fill="#ff6b6b">19%</text>
+  <text x="395" y="352" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#667788">conversión</text>
+  
+  <!-- Bar 2: Agendan reunión -->
+  <text x="80" y="420" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#8899aa">Leads que agendan reunión</text>
+  <rect x="80" y="430" width="670" height="50" rx="6" fill="url(#barGreen)" opacity="0.9"/>
+  <text x="770" y="462" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="42" fill="#00e5ff">67%</text>
+  <text x="875" y="462" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#667788">conversión</text>
+  
+  <!-- Multiplier badge -->
+  <rect x="900" y="300" width="220" height="80" rx="12" fill="none" stroke="#00b8d4" stroke-width="2" opacity="0.6"/>
+  <text x="1010" y="335" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="28" fill="#00e5ff">3.5x</text>
+  <text x="1010" y="365" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#8899aa">más conversión</text>
+  
+  <!-- Bottom section -->
+  <rect x="0" y="530" width="1200" height="97" fill="#0d1117" opacity="0.7"/>
+  
+  <!-- Mutor branding -->
+  <text x="80" y="575" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="28" fill="#00e5ff">mutor</text>
+  <text x="185" y="575" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="white">.online</text>
+  
+  <!-- CTA -->
+  <text x="80" y="605" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#667788">Agenda automática desde WhatsApp · Sin intervención humana</text>
+  
+  <!-- Arrow icon -->
+  <text x="1100" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" fill="#00b8d4">→</text>
+</svg>
